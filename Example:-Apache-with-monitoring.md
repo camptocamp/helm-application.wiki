@@ -1,6 +1,6 @@
 In this example, we use a sidekick container to be able to extract the Apache metrics.
 
-```
+```yaml
   services:
     apache:
       enabled: false
