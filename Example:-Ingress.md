@@ -17,7 +17,6 @@ services:
       enabled: true
       path: /
     service:
-      enabled: true
       servicePort: 80
       ports:
         - port: 80
