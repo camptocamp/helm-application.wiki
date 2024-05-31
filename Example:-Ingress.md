@@ -28,5 +28,9 @@ services:
         image:
           repository: camptocamp/image
           tag: latest
+        ports:
+          http:
+            containerPort: 8080
+            protocol: TCP
 ```
 
