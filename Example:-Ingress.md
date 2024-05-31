@@ -18,8 +18,9 @@ services:
       path: /
     service:
       enabled: true
+      servicePort: 80
       ports:
-        - port: 8080
+        - port: 80
           targetPort: http
           protocol: TCP
           name: http
