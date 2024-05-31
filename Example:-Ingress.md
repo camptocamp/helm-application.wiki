@@ -1,15 +1,28 @@
-Create a Deployment served by an Ingress.
+Create a Deployment served by an Ingress on `/`, with a tls.
 
 ```yaml
 ingress:
+  enabled: true
   hostGroups:
     test:
+      tls:
+        enabled: true
       hosts:
         - test.camptocamp.com
 
 services:
   deployment1:
     enabled: true
+    ingress:
+      enabled: true
+      path: /
+    service:
+      enabled: true
+      ports:
+        - port: 8080
+          targetPort: http
+          protocol: TCP
+          name: http
     containers:
       container1:
         image:
@@ -17,15 +30,3 @@ services:
           tag: latest
 ```
 
-  services:
-    avenir:
-      enabled: true
-      containers:
-        avenir:
-          resources:
-            requests:
-              cpu: 10m
-              memory: 32Mi
-            limits:
-              cpu: 100m
-              memory: 128Mi
