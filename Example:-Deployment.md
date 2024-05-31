@@ -3,6 +3,7 @@ Create an elementary Deployment.
 ```yaml
 services:
   deployment1:
+    enabled: true
     containers:
       container1:
         image:
