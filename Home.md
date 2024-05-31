@@ -24,7 +24,7 @@ It can create:
 
 Examples:
 * [Variable substitution](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Variable-substitution).
-* [Config container](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-config-container).
+* [Config container](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Config-container).
 * [Apache with monitoring](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Apache-with-monitoring).
 
 [Reference Documentation](https://github.com/camptocamp/helm-custom-pod/blob/master/values.md).
