@@ -7,7 +7,7 @@ For that, we use the following values
 
   services:
     mapserver:
-      enabled: false
+      enabled: true
 
       volumes:
         configs:
