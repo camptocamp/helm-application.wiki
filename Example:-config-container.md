@@ -1,4 +1,4 @@
-Example of using helm-application on an application based on tow container one with the configuration, and one with the application.
+Example of using helm-application on an application based on tow container, one with the configuration, and one with the application.
 
 One concrete example is using the Camptocamp generic MapServer image, and one image that contains the MapFiles.
 
