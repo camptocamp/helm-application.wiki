@@ -13,7 +13,7 @@ It can create:
   * [CronJob](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/cronjob.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-CronJob))
   * [Job](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/job.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Job))
   * [StatefulSet](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/statefulset.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-StatefulSet))
-  * [PodDisruptionBudget](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/pdb.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-PodDisruptionBudget))
+  * [PodDisruptionBudget](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/pdb.yaml)
 * Network:
   * [Ingress](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/ingress.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Ingress))
   * [Service](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/service.yaml)
