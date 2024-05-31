@@ -1,6 +1,10 @@
 Create an elementary Deployment.
 
 ```yaml
+serviceAccount:
+  create: true
+  name: serviceaccount1
+
 services:
   deployment1:
     enabled: true
