@@ -7,6 +7,7 @@ configMaps:
 
 services:
   deployment1:
+    enabled: true
     containers:
       container1:
         image:
