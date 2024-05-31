@@ -15,6 +15,6 @@ services:
         env:
           env1:
             type: configMap
-            name: self-metadata
+            name: self
             key: data1
 ```
