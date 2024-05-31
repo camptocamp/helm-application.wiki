@@ -1,3 +1,5 @@
+Create a ConfigMap with one value and use it in a container as an environment variable.
+
 ```yaml
 configMaps:
   content:
