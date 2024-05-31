@@ -4,7 +4,7 @@ This project will offer everything needed to host a simple application in Kubern
 
 It can create:
 * Data:
-  * [ConfigMap](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/configmap.yaml)
+  * [ConfigMap](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/configmap.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-ConfigMap))
   * [Secret](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/secret.yaml)
   * [ConfigMap metadata](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/cm_metadata.yaml)
   * [Secret for Docker container registries](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/secret-docker-registry.yaml)
@@ -25,3 +25,5 @@ It can create:
 Examples:
 * [Apache with monitoring](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Apache-with-monitoring)
 * [Config container](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-config-container)
+
+[Reference Documentation](https://github.com/camptocamp/helm-custom-pod/blob/master/values.md).
