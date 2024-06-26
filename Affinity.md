@@ -16,7 +16,7 @@ But this will be no easy to don't that two pods of the deployment not on the sam
 ```yaml
 affinity:
   podAntiAffinity:
-    topologyKey: "kubernetes.io/hostname"
+    topologyKey: kubernetes.io/hostname
 ```
 
 And if you want to use your own labels:
