@@ -1,3 +1,5 @@
+This corresponds to the versions > `2.3.0`.
+
 On the containers we can specify the affinity as row e.g. like that:
 ```yaml
 affinity:
