@@ -30,6 +30,10 @@ This HELM chart is as near as possible to the original Kubernetes files, the maj
   - `SERVICE_<SERCICE>_NAME` with the service name
   - `SERVICE_<SERVICE>_CONTAINER_<CONTAINER>_IMAGE_TAG` with the tag of the service container image.
 
+Documentation:
+* [[Affinity]].
+* [[Environment variables]]
+
 It can create:
 * Data:
   * [ConfigMap](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/configmap.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-ConfigMap)).
