@@ -31,8 +31,10 @@ This HELM chart is as near as possible to the original Kubernetes files, the maj
   - `SERVICE_<SERVICE>_CONTAINER_<CONTAINER>_IMAGE_TAG` with the tag of the service container image.
 
 Documentation:
+* [[Images]].
+* [[Environment variables]].
 * [[Affinity]].
-* [[Environment variables]]
+* [[Helpers]].
 
 It can create:
 * Data:
