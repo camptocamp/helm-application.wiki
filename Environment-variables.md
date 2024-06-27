@@ -1,3 +1,8 @@
+In the containers, you can define the `env` and `configMapNameOverride` dictionaries with, for the env:
+
+The key represents the environment variable name, and the value is a dictionary with a `type` key.
+
+
 On the container, you can specify the environment variable like that:
 ```yaml
 ENV_NAME:
@@ -54,4 +59,15 @@ USED_ENV_NAME:
 ENV_NAME:
   value: prefix-$(USED_ENV_NAME)-postfix
   order: 1
+```
+
+Currently, we put at first the `order` <= `0` and at last the `order` > `0`, default is `0` (first).
+
+
+If the type is `none` the environment variable will be ignored, example:
+
+```yaml
+env:
+  VAR:
+    type: none
 ```
