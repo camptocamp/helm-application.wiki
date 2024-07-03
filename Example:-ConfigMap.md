@@ -1,3 +1,11 @@
+Values present in the metadata config map:
+  - `CHART_NAME` with the chart name.
+  - `RELEASE_NAME` with the release name.
+  - `RELEASE_NAMESPACE` with the namespace.
+  - `WEB_HOST` with the host of the first ingress.
+  - `SERVICE_<SERCICE>_NAME` with the service name.
+  - `SERVICE_<SERVICE>_CONTAINER_<CONTAINER>_IMAGE_TAG` with the tag of the service container image.
+
 Create a ConfigMap with one value and use it in a container as an environment variable.
 
 ```yaml
