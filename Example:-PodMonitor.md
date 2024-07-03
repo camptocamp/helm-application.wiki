@@ -1,3 +1,6 @@
+> [!NOTE] 
+> Non stadard Kubernetes object, requires [Prometheus Operator](https://github.com/prometheus-operator/prometheus-operator).
+
 Create a Deployment with a PodMonitor.
 
 ```yaml
