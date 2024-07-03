@@ -1,4 +1,5 @@
-🛈 Requires version 2.4.0 🛈
+> [!NOTE] 
+> Requires version 2.4
 
 Create a Secret from a secret store with one value and use it in a container as an environment variable.
 
