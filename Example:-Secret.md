@@ -15,7 +15,7 @@ services:
           tag: latest
         env:
           env1:
-            type: configMap
+            type: secret
             name: self
             key: secret1
 ```
