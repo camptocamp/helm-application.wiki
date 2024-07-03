@@ -20,7 +20,7 @@ This HELM chart is as near as possible to the original Kubernetes files, the maj
   - `app.kubernetes.io/name`
   - `app.kubernetes.io/instance`
   - `app.kubernetes.io/component`
-- Use the name `self` or `self-metadata` on Secret/ConfigMap selector (env and volumes) to select internal Secret/ConfigMap and respectively ConfigMap metadata.
+- Use the name `self`, `self-metadata` or `self-external` on Secret/ConfigMap selector (env and volumes) to select internal Secret/ConfigMap,  ConfigMap metadata and respectively secret from external store.
 - Automatically used configured Docker registries Secret configuration.
 - Be able to create a metadata ConfigMap with:
   - `CHART_NAME` with the chert name
