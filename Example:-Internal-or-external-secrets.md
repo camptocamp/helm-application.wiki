@@ -1,4 +1,5 @@
-🛈 Requires version 2.4.0 🛈
+> [!NOTE] 
+> Requires version 2.4
 
 Create an application with internal secrets that can be easily externalized.
 
