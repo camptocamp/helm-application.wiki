@@ -1,4 +1,4 @@
-Create a Secret from a secret stroe with one value and use it in a container as an environment variable.
+Create a Secret from a secret store with one value and use it in a container as an environment variable.
 
 ```yaml
 externalSecret:
