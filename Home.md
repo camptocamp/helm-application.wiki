@@ -61,5 +61,6 @@ Examples:
 * [Variable substitution](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Variable-substitution).
 * [Config container](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Config-container).
 * [Apache with monitoring](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Apache-with-monitoring).
+* [Internal or external secrets](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Internal-or-external-secrets).
 
 [Reference Documentation](https://github.com/camptocamp/helm-custom-pod/blob/master/values.md).
