@@ -1,6 +1,9 @@
 > [!NOTE] 
 > Requires version 2.4
 
+> [!NOTE] 
+> Non stadard Kubernetes object, requires [external secret](https://external-secrets.io/) operator.
+
 Create a Secret from a secret store with one value and use it in a container as an environment variable.
 
 ```yaml
