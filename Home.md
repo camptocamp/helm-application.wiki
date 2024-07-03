@@ -42,6 +42,7 @@ It can create:
   * [Secret](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/secret.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Secret)).
   * [ConfigMap metadata](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/cm_metadata.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-ConfigMap-metadata)).
   * [Secret for Docker container registries](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/secret-docker-registry.yaml).
+  * [External secret](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/external-secret.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-External-secret)).
 * Pod:
   * [Deployment](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/deployment.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-Deployment)).
   * [CronJob](https://github.com/camptocamp/helm-custom-pod/blob/master/templates/cronjob.yaml) ([Example](https://github.com/camptocamp/helm-custom-pod/wiki/Example:-CronJob)).
