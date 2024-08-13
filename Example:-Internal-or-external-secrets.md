@@ -11,12 +11,13 @@ secrets:
     secret1: value1
 
 externalSecret:
-  enhable: false
-  serviceName: secret
-  data:
-    secret1:
-      remoteRef:
-        key: my-secret1
+  my-name:
+    enhable: false
+    serviceName: secret
+    data:
+      secret1:
+        remoteRef:
+          key: my-secret1
 
 services:
   deployment1:
@@ -29,7 +30,7 @@ services:
         env:
           env1:
             type: secret
-            name: self-external
+            name: self
             key: secret1
 ```
 
@@ -40,8 +41,9 @@ secrets:
   enhable: false
 
 externalSecret:
-  enhable: true
-  secretStoreRef:
-    name: my-secret-store
-    kind: SecretStore
+  my-name:
+    enhable: true
+    secretStoreRef:
+      name: my-secret-store
+      kind: SecretStore
 ```
