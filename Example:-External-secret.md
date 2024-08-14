@@ -31,3 +31,21 @@ services:
             name: self-external-my-secret
             key: secret1
 ```
+
+Docker registries from external secrets:
+```
+dockerregistry:
+  external: true
+  content:
+    docker.io:
+      email: docker-hub@camptocamp.com
+      username: c2cgisbot
+      password: '1234'
+      url: docker.io
+    ghcr.io:
+      externalEmail: ghcr-email
+      externalUsername: ghcr-username
+      externalPassword: ghcr-password
+      externalUrl: ghcr-url
+```
+The `docker.io` is directly provided, `ghcr.io` throw the external secret, all combinations are allowed.
