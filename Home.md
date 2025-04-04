@@ -1,4 +1,4 @@
-Welcome to the helm-custom-pod wiki!
+Welcome to the helm-application wiki!
 
 This project will offer everything needed to host a simple application in Kubernetes, just by writing value files.
 
