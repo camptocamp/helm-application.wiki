@@ -28,7 +28,7 @@ services:
         env:
           env1:
             type: secret
-            name: self-external-my-secret
+            name: self-external-secret-my-secret
             key: secret1
 ```
 
