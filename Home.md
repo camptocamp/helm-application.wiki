@@ -48,6 +48,7 @@ It can create:
   * [Service](https://github.com/camptocamp/helm-application/blob/master/templates/service.yaml).
 * Monitoring:
   * [PodMonitor](https://github.com/camptocamp/helm-application/blob/master/templates/podmonitor.yaml) ([Example](https://github.com/camptocamp/helm-application/wiki/Example:-PodMonitor)).
+  * [Traefik middleware](https://github.com/camptocamp/helm-application/blob/master/templates/traefik-middleware.yaml) ([Example](https://github.com/camptocamp/helm-application/wiki/Example:-Traefik-middleware)).
 * Security:
   * [ServiceAccount](https://github.com/camptocamp/helm-application/blob/master/templates/serviceaccount.yaml) ([Example](https://github.com/camptocamp/helm-application/wiki/Example:-ServiceAccount)).
 
