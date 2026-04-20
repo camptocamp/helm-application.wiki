@@ -43,6 +43,7 @@ It can create:
   * [Job](https://github.com/camptocamp/helm-application/blob/master/templates/job.yaml) ([Example](https://github.com/camptocamp/helm-application/wiki/Example:-Job)).
   * [StatefulSet](https://github.com/camptocamp/helm-application/blob/master/templates/statefulset.yaml) ([Example](https://github.com/camptocamp/helm-application/wiki/Example:-StatefulSet)).
   * [PodDisruptionBudget](https://github.com/camptocamp/helm-application/blob/master/templates/pdb.yaml).
+  * [HorizontalPodAutoscaler](https://github.com/camptocamp/helm-application/blob/master/templates/hpa.yaml) ([Example](https://github.com/camptocamp/helm-application/wiki/Example:-HorizontalPodAutoscaler)).
 * Network:
   * [Ingress](https://github.com/camptocamp/helm-application/blob/master/templates/ingress.yaml) ([Example](https://github.com/camptocamp/helm-application/wiki/Example:-Ingress)).
   * [Service](https://github.com/camptocamp/helm-application/blob/master/templates/service.yaml).
