@@ -33,7 +33,7 @@ services:
 ```
 
 Docker registries from external secrets:
-```
+```yaml
 dockerregistry:
   external: true
   content:
