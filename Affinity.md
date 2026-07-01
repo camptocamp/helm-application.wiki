@@ -26,5 +26,5 @@ And if you want to use your own labels:
 affinity:
   podAntiAffinity:
     labelSelector:
-        k1: v1
+      k1: v1
 ```
