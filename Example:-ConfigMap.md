@@ -59,3 +59,40 @@ services:
             - key: data1
               path: data1.yaml
 ```
+
+
+Create a ConfigMap with a container entrypoint.
+
+
+```yaml
+configMaps:
+  content:
+    entrypoint: 
+      value: |-
+        #!/bin/bash -eu
+        rm -rf /tmp/*
+        exec "$@"
+
+services:
+  deployment1:
+    enabled: true    
+    containers:
+      container1:
+        image:
+          repository: camptocamp/image
+          tag: latest
+        command:
+          - /usr/local/bin/entrypoint
+        volumeMounts:
+          /usr/local/bin/entrypoint:
+            name: entrypoint
+            subPath: entrypoint
+            readOnly: true
+    volumes:
+      entrypoint:
+        configMap:
+          defaultMode: 0755
+          items:
+            - key: entrypoint
+              path: entrypoint
+```
